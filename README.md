@@ -126,7 +126,6 @@ Field or high-resolution validation (e.g. UNCCD 15.3.1 sub-indicators, Landsat l
 Remote sensing & Earth observation · geospatial data engineering · weak-supervision / proxy-label design · MCDA (AHP) · time-series feature engineering without leakage · class-imbalance handling · temporal, rolling-origin and spatial-block validation · model explainability (SHAP) · uncertainty and backtesting · scientific communication & dashboard delivery
 
 ---
-
 ## Repository structure
 ```
 ├── RESULTS.md        # full tables, per-governorate results
@@ -134,9 +133,8 @@ Remote sensing & Earth observation · geospatial data engineering · weak-superv
 └── README.md
 ```
 
-
 ## References
 Saaty (1980), AHP · Breiman (2001), Random Forests · Chen & Guestrin (2016), XGBoost · Lundberg & Lee (2017), SHAP · Jenks (1967), Natural Breaks · Sentinel-2, CHIRPS, ERA5-Land documentation · UNCCD SDG Indicator 15.3.1 Guidance
 
 ---
-**Amal Herch**, 2025–2026 
+**Amal Herch**,  2025–2026 
