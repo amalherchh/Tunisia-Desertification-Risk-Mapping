@@ -1,5 +1,4 @@
 # Tunisia Desertification Risk Mapping
-
 <p align="center">
   <img src="https://github.com/amalherchh/Tunisia-Desertification-Risk-Mapping/blob/main/img.jpeg?raw=true" alt="Tunisia Desertification Risk Mapping" width="850">
 </p>
